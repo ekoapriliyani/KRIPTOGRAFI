@@ -1,0 +1,33 @@
+FUNCTION caesar_encrypt(text, shift):
+    result = ""
+    FOR each character in text:
+        IF character is letter:
+            tentukan ASCII offset (A=65, a=97)
+            ubah karakter -> kode ASCII
+            geser dengan shift (mod 26)
+            ubah kembali ke karakter
+            tambahkan ke result
+        ELSE:
+            tambahkan langsung ke result
+    RETURN result
+
+FUNCTION caesar_decrypt(text, shift):
+    RETURN caesar_encrypt(text, -shift)
+
+PROGRAM UTAMA (Streamlit):
+    SET title "Caesar Cipher"
+    Tampilkan deskripsi aplikasi
+
+    FORM:
+        INPUT teks (textarea)
+        INPUT shift (angka 1–25)
+        PILIH operasi ("Enkripsi" atau "Dekripsi")
+        TOMBOL "Proses"
+
+    IF tombol ditekan:
+        IF operasi = Enkripsi:
+            hasil = caesar_encrypt(teks, shift)
+            tampilkan "Hasil Enkripsi"
+        ELSE:
+            hasil = caesar_decrypt(teks, shift)
+            tampilkan "Hasil Dekripsi"
