@@ -1,0 +1,78 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/26.0.16 Chrome/132.0.6834.196 Electron/34.2.0 Safari/537.36" version="26.0.16">
+  <diagram name="Page-1" id="iA5lMFRrFJ9tojtA6PIL">
+    <mxGraphModel dx="875" dy="518" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="KOn-nYMznp1le3C3kwjM-25" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="KOn-nYMznp1le3C3kwjM-1" target="KOn-nYMznp1le3C3kwjM-2" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="KOn-nYMznp1le3C3kwjM-1" value="Mulai" style="html=1;dashed=0;whiteSpace=wrap;shape=mxgraph.dfd.start" parent="1" vertex="1">
+          <mxGeometry x="382" y="75" width="80" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="KOn-nYMznp1le3C3kwjM-24" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="KOn-nYMznp1le3C3kwjM-2" target="KOn-nYMznp1le3C3kwjM-3" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="KOn-nYMznp1le3C3kwjM-2" value="Load Web UI" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="362" y="130" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="KOn-nYMznp1le3C3kwjM-23" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="KOn-nYMznp1le3C3kwjM-3" target="KOn-nYMznp1le3C3kwjM-4" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="KOn-nYMznp1le3C3kwjM-3" value="Input User:&lt;div&gt;- Text&lt;/div&gt;&lt;div&gt;- Key&lt;/div&gt;&lt;div&gt;- Pilih Mode (Enkripsi/Dekripsi)&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;" parent="1" vertex="1">
+          <mxGeometry x="362" y="219" width="120" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="KOn-nYMznp1le3C3kwjM-22" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="KOn-nYMznp1le3C3kwjM-4" target="KOn-nYMznp1le3C3kwjM-5" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="KOn-nYMznp1le3C3kwjM-4" value="Klik Proses" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="362" y="336" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="KOn-nYMznp1le3C3kwjM-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="KOn-nYMznp1le3C3kwjM-5" target="KOn-nYMznp1le3C3kwjM-6" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="KOn-nYMznp1le3C3kwjM-11" value="Enkripsi" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="KOn-nYMznp1le3C3kwjM-9" vertex="1" connectable="0">
+          <mxGeometry x="-0.3241" y="-2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KOn-nYMznp1le3C3kwjM-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="KOn-nYMznp1le3C3kwjM-5" target="KOn-nYMznp1le3C3kwjM-7" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="KOn-nYMznp1le3C3kwjM-12" value="Dekripsi" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="KOn-nYMznp1le3C3kwjM-10" vertex="1" connectable="0">
+          <mxGeometry x="-0.463" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KOn-nYMznp1le3C3kwjM-5" value="Mode" style="rhombus;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="382" y="424" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="KOn-nYMznp1le3C3kwjM-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="KOn-nYMznp1le3C3kwjM-6" target="KOn-nYMznp1le3C3kwjM-13" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="410" y="574" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KOn-nYMznp1le3C3kwjM-6" value="Pemrosesan Enkripsi" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="230" y="544" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="KOn-nYMznp1le3C3kwjM-7" value="Pemrosesan Dekripsi" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="500" y="544" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="KOn-nYMznp1le3C3kwjM-21" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="KOn-nYMznp1le3C3kwjM-13" target="KOn-nYMznp1le3C3kwjM-14" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="KOn-nYMznp1le3C3kwjM-13" value="Tampilkan Hasil" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" parent="1" vertex="1">
+          <mxGeometry x="365" y="624" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="KOn-nYMznp1le3C3kwjM-14" value="Selesai" style="html=1;dashed=0;whiteSpace=wrap;shape=mxgraph.dfd.start" parent="1" vertex="1">
+          <mxGeometry x="385" y="712" width="80" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="KOn-nYMznp1le3C3kwjM-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.654;entryY=0.014;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="KOn-nYMznp1le3C3kwjM-7" target="KOn-nYMznp1le3C3kwjM-13" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
